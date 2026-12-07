@@ -1,4 +1,4 @@
-<div align="center"> <img src="assets/banner.gif" alt="Reversed Codes" width="100%" /> </div>
+<div align="center"> <img src="assets/banner2.gif" alt="Reversed Codes" width="100%" /> </div>
 
 ## Hi there 👋
 
