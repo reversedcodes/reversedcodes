@@ -1,16 +1,28 @@
 ## Hi there 👋
 
-<!--
-**reversedcodes/reversedcodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **reversedcodes**.
 
-Here are some ideas to get you started:
+Since I was 13, I've been fascinated by programming, computers and science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ About Me
+
+- ![Germany](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/de.png "Germany") **From Germany**, 24 years old
+- 🔧 Into low-level work: C++, Rust, reverse engineering
+- 🚀 Building [TorchCS](https://github.com/TorchCS-MC), a high-performance Minecraft server written in C++ – currently in development, coming soon
+
+## 🛠️ Tech Stack
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+## 📌 Projects
+
+- **[TorchCS-MC](https://github.com/TorchCS-MC)** – high-performance Minecraft server (in development, coming soon)
+
+## 🌐 Discord
+
+[![Discord Presence](https://lanyard.cnrad.dev/api/1207069281137987679)](https://discord.com/users/1207069281137987679)
