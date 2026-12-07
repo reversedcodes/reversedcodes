@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.gif" alt="Reversed Codes" width="100%" />
+  <img src="assets/banner2.gif" alt="Reversed Codes" width="100%" />
 </div>
 
 ## Hi there 👋
