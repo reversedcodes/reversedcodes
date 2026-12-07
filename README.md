@@ -1,3 +1,5 @@
+<div align="center"> <img src="assets/banner.gif" alt="Reversed Codes" width="100%" /> </div>
+
 ## Hi there 👋
 
 I'm **reversedcodes**.
